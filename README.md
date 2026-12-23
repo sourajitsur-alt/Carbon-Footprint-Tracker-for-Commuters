@@ -14,6 +14,7 @@ The main objective of this project is to encourage sustainable commuting habits,
 - ✔ Provides a simple, user-friendly, and beginner-friendly interface.
 - ✔ Encourages eco-friendly travel choices and sustainable commuting.
 - ✔ Designed with an extendable structure for future enhancements.
+- designe with an extendable srtucture for a=future enhancemenet
 
 ## 🔧 Technology Stack
 
