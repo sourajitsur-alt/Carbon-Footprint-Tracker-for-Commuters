@@ -6,7 +6,6 @@ The **Carbon Footprint Tracker for Commuters** is a Python-based application des
 The main objective of this project is to encourage sustainable commuting habits, reduce carbon emissions, and promote environmental awareness by providing instant CO₂ emission calculations and insights.
 
 ## 🚀 Key Features
-
 - ✔ Calculate CO₂ emissions based on travel distance and transportation mode.
 - ✔ Supports multiple transport options, including car, bike, bus, train, walking, and cycling.
 - ✔ Displays instant carbon footprint results in kilograms of CO₂ (kg CO₂).
@@ -25,7 +24,7 @@ The main objective of this project is to encourage sustainable commuting habits,
 | Matplotlib | Graphs and data visualization |
 | Scikit-Learn | Future carbon emission prediction using machine learning |
 
-## 📈 Future Scope (Roadmap)
+## 📈 Future Scope
 
 - 🔹 **Weekly and Monthly Dashboard:** Track and analyze carbon emissions over different time periods.
 - 🔹 **Streamlit/Web Application:** Convert the Python script into an interactive web-based application.
@@ -48,3 +47,8 @@ The main objective of this project is to encourage sustainable commuting habits,
 This project aims to make commuters more environmentally conscious by providing an easy way to measure and understand their transportation-related carbon emissions. By comparing different travel modes and tracking emission patterns, users can make informed decisions and contribute towards a cleaner and greener environment.
 
 **"Track Your Travel. Measure Your Impact. Choose a Greener Future."** 🌿
+
+
+
+
+made by sourajit sur 
